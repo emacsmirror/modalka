@@ -1,8 +1,8 @@
 # Modalka
 
-[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.txt)
 [![MELPA](https://melpa.org/packages/modalka-badge.svg)](https://melpa.org/#/modalka)
-[![CI](https://github.com/mrkkrp/modalka/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/modalka/actions/workflows/ci.yaml)
+[![MELPA Stable](https://stable.melpa.org/packages/modalka-badge.svg)](https://stable.melpa.org/#/modalka)
 
 * [What is this?](#what-is-this)
   * [What Modalka is not](#what-modalka-is-not)
